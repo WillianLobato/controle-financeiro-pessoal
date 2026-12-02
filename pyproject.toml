@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "controle-financeiro-pessoal"
+version = "0.2.0"
+description = "Aplicação CLI em Python com SQLite para controle de receitas, despesas, categorias e resumos financeiros."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Willian Lobato dos Santos" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
