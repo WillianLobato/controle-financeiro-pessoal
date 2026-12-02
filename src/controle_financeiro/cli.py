@@ -183,8 +183,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Saldo Líquido     : {format_brl(summary.net_balance)}")
             print(f"Lançamentos       : {summary.transaction_count}")
             if summary.by_category:
-                print("
-Por categoria:")
+                print("\nPor categoria:")
                 print(f"{'Categoria':<20} {'Receitas':>14} {'Despesas':>14} {'Saldo':>14}")
                 print("-" * 66)
                 for cat in summary.by_category:
