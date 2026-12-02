@@ -18,19 +18,16 @@ Aplicação de linha de comando (**CLI**) em **Python** com persistência em **S
 ```text
 controle-financeiro-pessoal/
 ├── data/
-│   └── .gitkeep
 ├── src/
 │   └── controle_financeiro/
 │       ├── __init__.py
-│       ├── cli.py          # Interface de linha de comando (argparse)
-│       ├── database.py     # Persistência e consultas em SQLite
-│       ├── models.py       # Modelos de domínio e validações (Decimal / date)
-│       └── services.py     # Regras de negócio, resumos e exportação
-├── tests/
-│   └── test_financeiro.py
-├── .gitignore
-├── pyproject.toml
-└── README.md
+│       ├── cli.py          # Interface de linha de comando (mantida)
+│       ├── api.py          # Nova camada HTTP com FastAPI
+│       ├── database.py     # Persistência em SQLite
+│       ├── models.py       # Entidades, validação e Decimal
+│       └── services.py     # Regras de negócio compartilhadas por CLI e API
+└── tests/
+    └── test_financeiro.py
 ```
 
 ---
